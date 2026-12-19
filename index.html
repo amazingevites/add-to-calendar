@@ -118,9 +118,21 @@
       display: block;
       line-height: 1.2;
     }
+    input::-webkit-input-placeholder,
+    textarea::-webkit-input-placeholder {
+      color: rgba(102, 102, 102, 0.55);
+      opacity: 1;
+    }
     input::placeholder,
     textarea::placeholder {
-      color: rgba(102, 102, 102, 0.45);
+      color: rgba(102, 102, 102, 0.55);
+      opacity: 1;
+    }
+    .field-hint {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.72rem;
+      color: rgba(102, 102, 102, 0.65);
     }
     textarea {
       resize: vertical;
@@ -322,10 +334,12 @@
         <div>
           <label for="start-date">Start Date *</label>
           <input type="date" id="start-date" required />
+          <span class="field-hint">Select start date</span>
         </div>
         <div>
           <label for="end-date">End Date</label>
           <input type="date" id="end-date" />
+          <span class="field-hint">Optional</span>
         </div>
       </div>
 
@@ -333,10 +347,12 @@
         <div>
           <label for="start-time">Start Time</label>
           <input type="time" id="start-time" />
+          <span class="field-hint">Optional</span>
         </div>
         <div>
           <label for="end-time">End Time</label>
           <input type="time" id="end-time" />
+          <span class="field-hint">Optional</span>
         </div>
       </div>
 
@@ -356,7 +372,7 @@
         <button type="button" class="copy-btn" id="copy-btn">Copy</button>
       </div>
       <p class="helper-text">Paste this link into your calendar button in Canva so guests can add the event to their calendar.</p>
-      <a id="preview-link" class="btn-secondary btn" target="_blank">Preview Guest Page</a>
+      <a id="preview-link" class="btn" target="_blank" rel="noopener">Preview Guest Page</a>
     </div>
 
     <p class="fine-print">Created for Amazing E-vites customers only. You may not resell, redistribute, or share this tool.</p>
